@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css">
+</head>
+
+<body class="m-0 p-0 bg-amber-300">
+    <!-- <header>
+        <nav>
+            <ul
+          class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-slate-800 rounded-lg bg-slate-900 md:space-x-8 md:flex-row md:mt-0 md:border-0 md:bg-transparent">
+           
+                <li class="text-cyan-700 font-bold bg-red-600 rounded-b-lg p-3 ">MY LOGO</li>
+                <li class="text-cyan-700 font-bold py-3">HOME</li>
+                <li class="text-cyan-700 font-bold py-3">ABOUT</li>
+                <li class="text-cyan-700 font-bold py-3">SERVICE</li>
+                <li class="text-cyan-700 font-bold py-3">LOGOUT</li>
+            </ul>
+        </nav>
+    </header> -->
+    <br>
+     <nav class="bg-slate-950 border-b border-slate-800 fixed w-full z-20 top-0 start-0">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+
+      <a href="#" class="flex items-center space-x-3 group">
+        <!-- <div
+          class="bg-gradient-to-tr from-orange-600 to-yellow-400 p-2 rounded-lg shadow-[0_0_15px_rgba(234,88,12,0.6)] group-hover:scale-110 transition-transform">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+        </div> -->
+        <span class="self-center text-xl font-bold text-white tracking-tight">APNA<span
+            class="text-orange-500">SEWGYYYYY</span></span>
+      </a>
+
+      <!-- <div class="flex items-center md:order-2 space-x-3">
+        <div class="relative">
+          <button type="button" onclick="toggleDropdown()"
+            class="flex text-sm bg-slate-800 rounded-full focus:ring-4 focus:ring-orange-500/50 transition-all border-2 border-transparent hover:border-orange-500"
+            id="user-menu-button">
+            <span class="sr-only">Open user menu</span>
+            <img class="w-10 h-10 rounded-full" src="./assets/dp.jpeg" alt="user photo">
+          </button>
+
+          <div id="user-dropdown"
+            class="dropdown-hidden absolute right-0 mt-3 z-50 w-48 bg-slate-900 border border-slate-700 rounded-xl shadow-2xl divide-y divide-slate-800">
+            <div class="px-4 py-3">
+              <span class="block text-sm text-white font-semibold">Vivek vala</span>
+              <span class="block text-xs text-slate-400 truncate">vivekvala250@gmail.com</span>
+            </div>
+            <ul class="py-2">
+              <li><a href="#"
+                  class="block px-4 py-2 text-sm text-slate-300 hover:bg-orange-600 hover:text-white transition-colors">Dashboard</a>
+              </li>
+              <li><a href="#"
+                  class="block px-4 py-2 text-sm text-slate-300 hover:bg-orange-600 hover:text-white transition-colors">Settings</a>
+              </li>
+              <li><a href="#" class="block px-4 py-2 text-sm text-red-400 hover:bg-red-500/10 transition-colors">Sign
+                  out</a></li>
+            </ul>
+          </div>
+        </div>
+        <button onclick="toggleMobileMenu()" type="button"
+          class="inline-flex items-center p-2 w-10 h-10 justify-center text-slate-400 rounded-lg md:hidden hover:bg-slate-800 focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+          </svg>
+        </button>
+      </div> -->
+      <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-user">
+        <ul
+          class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-slate-800 rounded-lg bg-slate-900 md:space-x-8 md:flex-row md:mt-0 md:border-0 md:bg-transparent">
+          <li><a href="#" class="nav-link-3d fire-border block py-2 px-3 text-slate-300" aria-current="page">Home</a>
+          </li>
+          <li><a href="#" class="nav-link-3d fire-border block py-2 px-3 text-slate-300">Services</a></li>
+          <li><a href="#" class="nav-link-3d fire-border block py-2 px-3 text-slate-300">Pricing</a></li>
+          <li><a href="#" class="nav-link-3d fire-border block py-2 px-3 text-slate-300">Contact</a></li>
+          <li><a href="#" class="nav-link-3d fire-border block py-2 px-3 text-orange-500">LOGOUT</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+     
+      <section class="relative flex items-center justify-center overflow-hidden bg-slate-950 pt-32 pb-20">
+
+    <div class="absolute inset-0 z-0">
+      <div class="absolute inset-0  bg-amber-300 from-slate-950 via-slate-950/60 to-slate-950"></div>
+    </div>
+
+    <div class="relative z-10 max-w-screen-xl px-4 mx-auto text-center">
+      <h1 class="mb-6 text-4xl font-extrabold tracking-tight  text-black md:text-5xl lg:text-6xl leading-tight">
+        “ HELOOO GUYS , WELCOME APNA SWEEGY  <br class="hidden md:block"> Indian Street Food Express”
+        <br>
+      </h1>
+      <br>
+      <div class="flex justify-center">
+        <a href="#gallery"
+          class="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-white bg-orange-600 rounded-full hover:bg-orange-700 hover:scale-105 transition-all shadow-[0_0_30px_rgba(234,88,12,0.3)] group">
+          MR/MS THIS IS FAST FOOD BUY 
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+   <main class="w-full">
+  <section id="title" class="max-w-7xl mx-auto px-4 py-10">
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+      <img 
+        src="https://blog.swiggy.com/wp-content/uploads/2024/11/Image-1_mumbai-vada-pav-1024x538.png"
+        alt="Mumbai Vada Pav"
+        class="w-full h-56 object-cover rounded-xl shadow-lg hover:scale-105 transition duration-300"
+      />
+
+      <img 
+        src="https://thumbs.dreamstime.com/b/unhealthy-fast-food-delivery-menu-featuring-assorted-burgers-cheeseburgers-nuggets-french-fries-soda-high-calorie-low-356045884.jpg"
+        alt="Mumbai Vada Pav"
+        class="w-full h-56 object-cover rounded-xl shadow-lg hover:scale-105 transition duration-300"
+      />
+
+      <img 
+        src="https://blog.swiggy.com/wp-content/uploads/2024/11/Image-1_mumbai-vada-pav-1024x538.png"
+        alt="Mumbai Vada Pav"
+        class="w-full h-56 object-cover rounded-xl shadow-lg hover:scale-105 transition duration-300"
+      />
+
+      <img 
+        src="https://blog.swiggy.com/wp-content/uploads/2024/11/Image-1_mumbai-vada-pav-1024x538.png"
+        alt="Mumbai Vada Pav"
+        class="w-full h-56 object-cover rounded-xl shadow-lg hover:scale-105 transition duration-300"
+      />
+
+    </div>
+  </section>
+</main>
+
+    <footer></footer>
+</body>
+
+</html>
